@@ -1,0 +1,17 @@
+# Build artifacts
+build/
+cmake-build-*/
+*.o
+*.so
+*.a
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary output
+cpp_output.txt
